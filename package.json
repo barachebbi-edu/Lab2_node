@@ -3,9 +3,11 @@
   "version": "1.0.0",
   "description": "Node.js learning labs",
   "main": "server.js",
+  "type": "module",
   "scripts": {
     "start": "node server.js",
     "lab2": "node Lab2_UsingModules.js",
+    "lab2-modern": "node Lab2_Moder.mjs",
     "test": "node --test"
   },
   "dependencies": {

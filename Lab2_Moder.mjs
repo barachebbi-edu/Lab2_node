@@ -2,6 +2,7 @@
 // Using modern ES module syntax
 
 import { validateEvent, validateEmail } from './utils/validators.mjs';
+import { formatDate } from './utils/helpers.mjs';
 
 console.log('🎯 MODERN ES MODULES\n');
 
